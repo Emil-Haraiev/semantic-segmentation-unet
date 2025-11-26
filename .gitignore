@@ -1,0 +1,17 @@
+
+.venv/
+venv/
+
+
+data/
+saved_images/
+
+
+*.pth
+*.pth.tar
+
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
